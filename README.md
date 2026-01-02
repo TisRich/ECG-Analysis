@@ -1,2 +1,2 @@
 # ECG-Analysis
-This project is designed to build a system that observes reliability of healthcare technology advances. Human physiological signals differ across all human beings but may have similar waveform behavior that implies a consistent diagnosis.
+This project is designed to build a system that observes reliability of healthcare technology advances. Human physiological signals differ across all human beings but may have similar waveform behavior that implies a consistent diagnosis. This ECG rhythm analysis pipeline using MIT-BIH data, combines signal processing, ectopy burden metrics, HRV analysis, and non-parametric statistical testing to differentiate normal, abnormal, and alarming rhythms.
