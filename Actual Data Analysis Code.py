@@ -41,6 +41,8 @@ records = sorted([f[:-4] for f in os.listdir(sampleecg_data) if f.endswith(".hea
 
 seconds = 20     # For ECG plot
 RR_MINUTES = 5   # For RR plot + V/A counts (5-minute window)
+# Citation validating choice for 5 minutes as a reliable time to analyze short term data:
+# European Heart Journal (1996) 17, 354–381 guidelines heart rate variability. (n.d.). https://www.escardio.org/static-file/Escardio/Guidelines/Scientific-Statements/guidelines-Heart-Rate-Variability-FT-1996.pdf 
 
 
 # 4) Data Analysis
@@ -200,3 +202,4 @@ print(Sample_ID)
 print("Excel saved to:", excel_path)
 print("Plot directory exists:", os.path.exists(plot_dir))
 print("Plot directory path:", plot_dir)
+
